@@ -1,0 +1,48 @@
+{
+  "log_level": "info",
+  "proxy": {
+    "type": "socks5",
+    "host": "127.0.0.1",
+    "port": 7897,
+    "username": "",
+    "password": ""
+  },
+  "fake_ip": {
+    "enabled": true,
+    "cidr": "198.18.0.0/15"
+  },
+  "timeout": {
+    "connect": 8000,
+    "send": 8000,
+    "recv": 8000
+  },
+  "proxy_rules": {
+    "allowed_ports": [80, 443],
+    "dns_mode": "direct",
+    "ipv6_mode": "proxy",
+    "udp_mode": "auto",
+    "udp_fallback": "block",
+    "routing": {
+      "enabled": true,
+      "priority_mode": "order",
+      "default_action": "proxy",
+      "use_default_private": true,
+      "rules": []
+    }
+  },
+  "bypass_network_service": false,
+  "child_injection": true,
+  "child_injection_mode": "filtered",
+  "target_processes": [
+    "GeminiConnector.exe"
+  ],
+  "child_injection_exclude": [
+    "GeminiCrashpadHandler.exe",
+    "GeminiAppLauncher.exe",
+    "cmd.exe",
+    "powershell.exe",
+    "pwsh.exe",
+    "conhost.exe"
+  ],
+  "traffic_logging": false
+}

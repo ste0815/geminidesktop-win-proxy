@@ -1,0 +1,20 @@
+# Build outputs & IDE caches
+build/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+
+# Runtime logs
+logs/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
